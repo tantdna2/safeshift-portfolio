@@ -1,0 +1,15 @@
+{
+  "seeds": [
+    0,
+    1
+  ],
+  "model_call_caps": [
+    5,
+    8
+  ],
+  "review_caps": [
+    1,
+    2
+  ],
+  "mini_conversion_n": 1
+}

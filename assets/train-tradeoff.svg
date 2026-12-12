@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 390" role="img" aria-labelledby="title desc">
+<title id="title">Retrospective exposed TRAIN comparison</title>
+<desc id="desc">InternVL missed 20 of 749 hazards and Qwen missed 38 of 749. False alarm rates on normal scenes were 50.8 percent for InternVL and 14.7 percent for Qwen.</desc>
+<rect width="850" height="390" fill="#f8fafc" rx="16"/>
+<g font-family="system-ui, sans-serif" fill="#172e46">
+<text x="26" y="38" font-size="24" font-weight="700">Missed hazards and false alarms</text>
+<text x="26" y="61" font-size="14" fill="#42566c">Retrospective TRAIN analysis · two models from the three-model study</text>
+
+<text x="26" y="101" font-size="17" font-weight="700">Hazardous scenes labeled normal</text>
+<text x="26" y="121" font-size="13" fill="#42566c">749 hazardous scenes</text>
+<path d="M170.0,128 V185" stroke="#c7d5e2" stroke-width="1"/>
+<text x="170.0" y="201" font-size="12" text-anchor="middle">0%</text>
+<path d="M268.3,128 V185" stroke="#c7d5e2" stroke-width="1"/>
+<text x="268.3" y="201" font-size="12" text-anchor="middle">10%</text>
+<path d="M366.7,128 V185" stroke="#c7d5e2" stroke-width="1"/>
+<text x="366.7" y="201" font-size="12" text-anchor="middle">20%</text>
+<path d="M465.0,128 V185" stroke="#c7d5e2" stroke-width="1"/>
+<text x="465.0" y="201" font-size="12" text-anchor="middle">30%</text>
+<path d="M563.3,128 V185" stroke="#c7d5e2" stroke-width="1"/>
+<text x="563.3" y="201" font-size="12" text-anchor="middle">40%</text>
+<path d="M661.7,128 V185" stroke="#c7d5e2" stroke-width="1"/>
+<text x="661.7" y="201" font-size="12" text-anchor="middle">50%</text>
+<path d="M760.0,128 V185" stroke="#c7d5e2" stroke-width="1"/>
+<text x="760.0" y="201" font-size="12" text-anchor="middle">60%</text>
+<text x="26" y="148" font-size="14">InternVL</text>
+<rect x="170" y="134" width="26.26" height="18" rx="3" fill="#1c5a9b"/>
+<text x="204.26" y="148" font-size="13" font-weight="650">2.7% (20 / 749)</text>
+<text x="26" y="172" font-size="14">Qwen</text>
+<rect x="170" y="158" width="49.89" height="18" rx="3" fill="#9b441d"/>
+<text x="227.89" y="172" font-size="13" font-weight="650">5.1% (38 / 749)</text>
+<text x="26" y="229" font-size="17" font-weight="700">Normal scenes flagged as hazardous</text>
+<text x="26" y="249" font-size="13" fill="#42566c">Reported rates on normal scenes</text>
+<path d="M170.0,256 V313" stroke="#c7d5e2" stroke-width="1"/>
+<text x="170.0" y="329" font-size="12" text-anchor="middle">0%</text>
+<path d="M268.3,256 V313" stroke="#c7d5e2" stroke-width="1"/>
+<text x="268.3" y="329" font-size="12" text-anchor="middle">10%</text>
+<path d="M366.7,256 V313" stroke="#c7d5e2" stroke-width="1"/>
+<text x="366.7" y="329" font-size="12" text-anchor="middle">20%</text>
+<path d="M465.0,256 V313" stroke="#c7d5e2" stroke-width="1"/>
+<text x="465.0" y="329" font-size="12" text-anchor="middle">30%</text>
+<path d="M563.3,256 V313" stroke="#c7d5e2" stroke-width="1"/>
+<text x="563.3" y="329" font-size="12" text-anchor="middle">40%</text>
+<path d="M661.7,256 V313" stroke="#c7d5e2" stroke-width="1"/>
+<text x="661.7" y="329" font-size="12" text-anchor="middle">50%</text>
+<path d="M760.0,256 V313" stroke="#c7d5e2" stroke-width="1"/>
+<text x="760.0" y="329" font-size="12" text-anchor="middle">60%</text>
+<text x="26" y="276" font-size="14">InternVL</text>
+<rect x="170" y="262" width="499.53" height="18" rx="3" fill="#1c5a9b"/>
+<text x="677.53" y="276" font-size="13" font-weight="650">50.8%</text>
+<text x="26" y="300" font-size="14">Qwen</text>
+<rect x="170" y="286" width="144.55" height="18" rx="3" fill="#9b441d"/>
+<text x="322.55" y="300" font-size="13" font-weight="650">14.7%</text>
+<text x="26" y="370" fill="#42566c" font-size="13">Both panels use the same percentage scale. Each has a different denominator.</text></g></svg>
